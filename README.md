@@ -4,10 +4,8 @@
 <br> <br>
 
 ## 🤔 About me:
-Whats up?! My name is Letícia, I'm 19 years old and I live in Santa Catarina. Also, I have technical course in Systems Development and in Back-End Development from SENAI and, currently, I’m an undergraduate student of Information Systems at UNISUL and an IT technician at UFSC.
+Whats up?! My name is Letícia, I'm 20 years old and I live in Santa Catarina. Also, I have technical course in Systems Development and in Back-End Development from SENAI and, currently, I’m an undergraduate student of Information Systems at UNISUL and an IT technician at UFSC.
 I'm focused on innovation, knowledge and excellence and I really enjoy finding innovative solutions to problems!
-
-I'm also interested in developing databases, softwares and applications and exploring as many areas as I can (as data science and cibersecurity)...
 
 ## 🚀 Skills:
 
@@ -33,17 +31,21 @@ I'm also interested in developing databases, softwares and applications and expl
   <img src="https://img.shields.io/badge/Firebase-FFCA28.svg?style=for-the-badge&logo=Firebase&logoColor=black" /> 
   <img src="https://img.shields.io/badge/Canva-00C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" /> 
   <img src="https://img.shields.io/badge/Material%20Design-757575.svg?style=for-the-badge&logo=Material-Design&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white" />
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
+  <img src="https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white" />
+  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
 
 <br>  
 <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=let1ci4b&layout=compact&langs_count=7&theme=tokyonight"/>
-<br>
-
-## 👩🏻‍💻 Learning:
-<p>
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=Jetpack-Compose&logoColor=white" /> 
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F.svg?style=for-the-badge&logo=Spring-Boot&logoColor=white" /> 
-</p>  
+<br> 
 
 ## 😎 Contact ME:
 <p>
